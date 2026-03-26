@@ -1,0 +1,6 @@
+@lojaveiculos_HostAddress = http://localhost:5161
+
+GET {{lojaveiculos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
